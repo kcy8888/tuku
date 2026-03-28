@@ -1,0 +1,7 @@
+var GITHUB_TOKEN =‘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’；
+var REPO_OWNER =‘KCY8888’；
+var REPO_NAME =’shengtu’；
+var BRANCH = 'main'；
+var IMAGE_API_URL＝‘https://api.stability.ai/v1’；
+var IMAGE_API_KEY =‘STD-DHr343MsaeshEYwHu1oG’；
+var IMAGE_MODEL ='stable-diffusion-v1-6';
